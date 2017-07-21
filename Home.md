@@ -20,7 +20,7 @@
 ### Game Design
 
 #### Objective
-[explain the goal of the game]
+The goal of the Single Player Campaign is to gain more materials to be used in the party mode. The goal of the Party Mode Campaign is to build the most superior and stable structure.
 
 #### Gameplay Mechanics
 [detail the game mechanics, do not include anything about theme/artwork]
@@ -35,7 +35,7 @@
 ### Technical
 
 #### Scenes
-* [list the different scenes/screens used in the game]
+* Main Menu, Party Mode Campaign, Single Player Campaign
 
 #### Controls/Input
 [describe the control scheme used in the game]
@@ -44,7 +44,8 @@
 * Classes
   * [list classes needed and some basic information about required implementation]
 * SKS
-  * [list SKS files you will need to create]
+  * Main Menu, Party, Single
+
 
 [Back to top ^](#)
 
