@@ -23,10 +23,10 @@
 The goal of the Single Player Campaign is to gain more materials to be used in the party mode. The goal of the Party Mode Campaign is to build the most superior and stable structure.
 
 #### Gameplay Mechanics
-[detail the game mechanics, do not include anything about theme/artwork]
+After building a structure given a limit (either time or material), depending on the weather hazard, each material will be scored as well as the parameters of the structure.
 
 #### Level Design
-[describe what a typical level or puzzle would look like]
+There will be a sidebar on the right with material with the goal and constrictions on the top
 
 [Back to top ^](#)
 
