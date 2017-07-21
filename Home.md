@@ -39,12 +39,13 @@ The goal of the Single Player Campaign is to gain more materials to be used in t
 
 #### Controls/Input
 [describe the control scheme used in the game]
+There will be a sidebar with the different materials and possibly different shapes.
 
 #### Classes/SKS
 * Classes
-  * [list classes needed and some basic information about required implementation]
+  * GameScene.swift, GameViewController.swift (default), Material.swift (all properties regarding the materials by using enum), MSButtonNode.swift (default), Score.swift (handles all of the scoring and weather conditions)
 * SKS
-  * Main Menu, Party, Single
+  * Main Menu.sks, Party.sks, Single.sks, WeatherAnimation.sks (optional, polish)
 
 
 [Back to top ^](#)
