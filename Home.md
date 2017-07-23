@@ -57,24 +57,24 @@ There will be a sidebar with the different materials and possibly different shap
 
 #### Week 1
 _planing your game_
-* [goals for the week]
+* To complete most of Game Scenes
 
 #### Week 2
 _finishing a playable build_
-* [goals for the week, should be finishing a playable game]
+* To make a build where building and scoring is implemented
 
 #### Week 3
-* [goals for the week]
+* Work on party mode
 
 #### Week 4
-* [goals for the week, should be finishing all core gameplay]
+* Finish work on party mode
 
 #### Week 5
 _starting the polish_
-* [goals for the week]
+* Work on polish/Work on Single Player Mode (opt)
 
 #### Week 6
 _submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* Submit to App Store
 
 [Back to top ^](#)
