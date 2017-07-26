@@ -58,36 +58,40 @@ Write MVP
 
 #### Week 1
 _planing your game_
-* Game Design Document
+* Paper Prototyping [7 Hours]
+* Work on Game Design Document [5 Hours]
 
 #### Week 2
 _finishing a playable build_
-* To make a build where building and scoring is implemented
-* Complete Game Scenes
-* Functionality
-*Drag one or two diff shapes
+* Implement Game Scenes for the 2P Party Mode, 1P Campaign and Main Menu [2 Hours]
+* Implement physics for each texture (incl. collisions, contact masks, etc.) [3 Hours]
+* Add textures for each material used and their icons [2 Hours]
+* Create a sidebar where all texture icons are located [3 Hours]
+* Make each icon as a button that when clicked, adds a node for a material [2.5 Hours]
+* Implement a Material class which includes an enum which will be used for scoring [1 Day]
 
 #### Week 3
-* Work on party mode
-* Flesh out Gameplay
-* Add hazards
-* Implement scoring mechanism
+* Add weather hazards using the fields [1 Day]
+* Add in animations for the weather hazards [1 Day]
+* Implement a scoring mechanism that combines the type of material and the weather hazards [1 Day]
+* Add a camera that can be used for a higher ceiling [3 Hours]
+* Ensure that all physics are working properly [2 Hours]
+* User testing [3 Hours]
 
 #### Week 4
-* Finish work on party mode
-* Polish gameplay
-* No weird physics implemented
-* higher ceiling
+* Finish main gameplay for the 2P Party Mode, if not yet complete [1 Day]
+* Work on the 1P campaign [4 Days]
+	* Add in some levels [2 Days]
+	* Add in some rewards which have new materials and weather conditions to be used in Party Mode [2 Days]
 
 #### Week 5
-_starting the polish_
-* Work on polish/Work on Single Player Mode (opt)
-* Add animations, sounds, full polish
+* Work on polish [4 Days]
+	* Add animations and sounds
+	* Add in Game Center rewards
+	* User Testing
 * Ship to App Store
 
 #### Week 6
-_submitting to the App Store_
-* Submit to App Store
-* Polish, Add different mode
+* Add in unused features
 
 [Back to top ^](#)
